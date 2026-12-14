@@ -1,83 +1,195 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Messi vs. Ronaldo | Natan Admassu</title>
 
     <style>
         body {
-            font-family: Arial;
-            background-color: #eaf0f5;
+            font-family: Arial, sans-serif;
+            background-color: #edf1f5;
+            color: #26313d;
             margin: 0;
-            color: #222222;
         }
 
         header {
-            background-color: #18263a;
+            background-color: #142438;
             color: white;
             text-align: center;
-            padding: 30px;
+            padding: 45px 20px 30px;
+            border-top: 6px solid #d4af62;
+        }
+
+        .category {
+            color: #d4af62;
+            font-size: 14px;
+            letter-spacing: 3px;
+            font-weight: bold;
+        }
+
+        header h1 {
+            font-family: Georgia, serif;
+            font-size: 46px;
+            max-width: 900px;
+            margin: 20px auto;
+            line-height: 1.2;
+        }
+
+        header p {
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        header img {
+            width: 90%;
+            max-width: 750px;
+            border-radius: 6px;
+            margin-top: 20px;
+        }
+
+        header a {
+            color: #b8d9ed;
+        }
+
+        header .caption {
+            font-size: 12px;
+            color: #d0dae4;
+        }
+
+        nav {
+            background-color: white;
+            text-align: center;
+            padding: 18px;
+            border-bottom: 3px solid #d4af62;
+            line-height: 2.5;
+        }
+
+        nav a {
+            color: #142438;
+            font-size: 14px;
+            font-weight: bold;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        nav a:hover {
+            color: #b83e4c;
+            text-decoration: underline;
         }
 
         article {
             background-color: white;
-            width: 80%;
-            margin: 30px auto;
-            padding: 30px;
-            line-height: 1.8;
+            width: 92%;
+            max-width: 950px;
+            margin: 35px auto;
+            padding: 40px;
+            box-sizing: border-box;
+            border-radius: 6px;
+            box-shadow: 0 3px 12px #d5dce3;
+            line-height: 1.85;
         }
 
-        h1 {
-            font-size: 38px;
+        article p {
+            font-size: 17px;
+            margin-bottom: 22px;
         }
 
         h2 {
-            color: #18263a;
-            border-bottom: 3px solid #b83e4c;
-            padding-bottom: 8px;
-        }
-
-        img {
-            width: 100%;
-            max-width: 650px;
+            font-family: Georgia, serif;
+            color: #142438;
+            font-size: 28px;
+            border-left: 5px solid #b83e4c;
+            padding-left: 15px;
+            margin-top: 45px;
+            margin-bottom: 20px;
+            line-height: 1.3;
         }
 
         a {
-            color: #17649b;
+            color: #176d91;
         }
 
-        header a {
-            color: lightblue;
+        a:hover {
+            color: #b83e4c;
         }
 
-        .caption {
-            color: lightgray;
-            font-size: 13px;
+        .chart {
+            background-color: #f8fafb;
+            border: 1px solid #dce3e9;
+            border-radius: 6px;
+            padding: 15px;
+            margin: 30px 0;
         }
 
         iframe {
             width: 100%;
-            border: 0;
+            border: none;
+            background-color: white;
         }
 
-        nav {
-            background-color: #d5e5f2;
-            text-align: center;
-            padding: 15px;
-            line-height: 2;
+        #assists {
+            border-left-color: #168c96;
         }
 
-        nav a {
-            margin: 8px;
-            color: #18263a;
+        #laliga {
+            border-left-color: #d4af62;
+        }
+
+        #worldcup {
+            border-left-color: #168c96;
+        }
+
+        #conclusion {
+            border-left-color: #168c96;
+        }
+
+        #sources {
+            border-left-color: #d4af62;
+        }
+
+        ol {
+            background-color: #f2f5f8;
+            padding: 25px 25px 25px 45px;
+            border-radius: 5px;
+            font-size: 15px;
+            overflow-wrap: anywhere;
+        }
+
+        li {
+            margin-bottom: 12px;
         }
 
         footer {
-            background-color: #18263a;
+            background-color: #142438;
             color: white;
             text-align: center;
-            padding: 20px;
+            padding: 30px 20px;
+            border-bottom: 6px solid #d4af62;
+        }
+
+        footer p {
+            margin: 8px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 32px;
+            }
+
+            article {
+                padding: 20px;
+            }
+
+            h2 {
+                font-size: 24px;
+            }
+
+            nav a {
+                margin: 6px;
+            }
         }
     </style>
 </head>
@@ -86,7 +198,7 @@
 
 <header>
 
-    <p>SOCCER | DATA JOURNALISM</p>
+    <p class="category">SOCCER | DATA JOURNALISM</p>
 
     <h1>Messi vs. Ronaldo: Who Actually Had the Better Career?</h1>
 
@@ -133,7 +245,9 @@ As a soccer player myself, I've always thought it was interesting to hear people
 I immediately thought about analyzing how many goals each player scored in their respective domestic leagues. Goals are one of the simplest ways to measure a player's attacking performance because scoring goals is important to winning games. Based on my FBref domestic league data collection, <a href="https://fbref.com/en/players/dea698d9/Cristiano-Ronaldo">Cristiano Ronaldo scored 604 goals in 766 appearances</a>, while <a href="https://fbref.com/en/players/d70ce98e/Lionel-Messi">Lionel Messi scored 571 goals in 657 appearances</a>. So, Ronaldo has scored 33 more league goals than Messi. At first glance, you would think Ronaldo was a more successful league goal scorer just because of the larger number of league goals. But something else jumped out to me, Ronaldo has also played 109 more league games than Messi in this dataset. This caused me to question whether we could fairly compare the two players solely based on total league goals, because they both have not played an equal amount of games.
 </p>
 
-<iframe src="https://datawrapper.dwcdn.net/Y7OM9/1/" height="600" title="Domestic League Comparison"></iframe>
+<div class="chart">
+    <iframe src="https://datawrapper.dwcdn.net/Y7OM9/1/" height="600" title="Domestic League Goal Contributions"></iframe>
+</div>
 
 <p>
 To help better explain the difference between the two, I worked out how many goals each player scored per game. I took Messi's 571 league goals and divided them by his 657 appearances to get roughly 0.87 goals per game. Then I took Ronaldo's 604 league goals and divided them by his 766 appearances to get roughly 0.79 goals per game. While the difference may not appear significant, it becomes more meaningful when you consider how many games these players have been involved in. Using these calculations, Messi scored more frequently than Ronaldo in the domestic league data I collected. Therefore, using averages can sometimes provide a clearer picture than just comparing overall totals. Ronaldo had the upper hand in total league goals, but Messi was more effective in terms of the number of games he appeared in. That doesn't mean Ronaldo's goals weren't valuable or weren't as important as Messi's but that it highlights that there are different ways to evaluate a player's goalscoring efficiency.
@@ -153,7 +267,9 @@ Another important statistic I wanted to examine was assists. While scoring goals
 To understand their overall attacking contributions, I decided to combine their goals and assists. Messi's 571 goals and 262 assists gave him 833 total goal contributions, while Ronaldo's 604 goals and 156 assists gave him 760. After dividing these totals by their appearances, I found that Messi averaged 1.27 goal contributions per appearance, whereas Ronaldo averaged 0.99. Therefore, based on their respective average rates of contributing to goals through both scoring and assisting, Messi was able to contribute to more goals per appearance than Ronaldo.
 </p>
 
-<iframe src="https://datawrapper.dwcdn.net/XAA36/1/" height="600" title="Attacking Productivity Per 90 Minutes"></iframe>
+<div class="chart">
+    <iframe src="https://datawrapper.dwcdn.net/XAA36/1/" height="600" title="Attacking Productivity Per 90 Minutes"></iframe>
+</div>
 
 <p>
 I believe this is very important because it helps put into perspective why just looking at the number of total goals can lead to a misleading view of an attacker's overall performance. While Ronaldo's goalscoring record is certainly notable and large, given that he has scored over 600 goals in the domestic league data, Messi's additional ability to score goals while creating scoring opportunities for teammates gives him an edge when evaluating the two players' combined attacking production. That said, there are still many aspects of their play that were not measured by this analysis, including the difficulty of every goal they've scored, the level of competition faced during their careers, and the degree to which their contributions impacted the outcome of specific contests. Therefore, it would be unwise to assume that this single statistic definitively identifies one player as having the superior career.
@@ -191,7 +307,9 @@ In his first season of La Liga 2009-2010, Ronaldo scored 26 league goals while M
 The 2011-2012 season was one that brought up a lot of interest because both Messi and Ronaldo recorded remarkable goalscoring totals. Ronaldo had 46 league goals while Messi had a very impressive 50 league goals. When putting this into perspective the La Liga season only consists of 38 games, this means that both players scored more goals than the number of games in a league season. As someone who plays soccer, these numbers are hard to wrap my head around. It's incredible. Being able to score at this rate at that level just shows how both players separate themselves from the rest.
 </p>
 
-<iframe src="https://datawrapper.dwcdn.net/Ekf4Z/1/" height="600" title="La Liga Goals by Season"></iframe>
+<div class="chart">
+    <iframe src="https://datawrapper.dwcdn.net/Ekf4Z/1/" height="600" title="La Liga Goals by Season"></iframe>
+</div>
 
 <p>
 When looking at the graph above, what really stands out is how effective and consistent each player was during their entire time in La Liga. Both players weren't able to outscore each other every season. For instance, Messi scored 46 goals and Ronaldo scored 34 this was in the 2012-2013 season. However, in the next three seasons, Ronaldo was able to outscore Messi, including the 2014-2015 season, when he scored 48 league goals. When adding up the goals scored within those nine seasons, Ronaldo scored a total of 311 goals while Messi scored a total of 329. The total difference comes out to 18 goals over the nine seasons; this is an average difference of two goals per season in the nine seasons. Messi was able to outscore Ronaldo in five of the nine total seasons; Ronaldo outscored Messi in four. This really shows how close it was between the two players. Some people think that either Messi or Ronaldo is far above from the other, but the stats tell us a story of how close the competition between the two really is. A limitation for the graph is that it doesn't really put into perspective how many games or minutes each player has played throughout the whole season. But, when comparing their performances during the same period of time and same league, we are able to see and compare how they did against each other.
@@ -203,7 +321,9 @@ When looking at the graph above, what really stands out is how effective and con
 When looking at how Ronaldo and Messi individually performed in their domestic leagues, I also wanted to compare how they performed in another competition in which they played against the best of the best in Europe. The UEFA Champions League is thought of as the most prestigious competition in club soccer, and performing at a high level while staying consistent in this competition is what separates those who are good from those who are ultimately great. According to UEFA's records, <a href="https://www.uefa.com/uefachampionsleague/news/02a7-2136b8f054ea-76a61b3f9d24-1000--cristiano-ronaldo-in-the-champions-league-records-stats-wh/">Ronaldo has gone on to score 140 Champions League goals in 183 appearances</a>, while <a href="https://www.uefa.com/uefachampionsleague/news/02a7-212c29181390-c681db1beaba-1000--lionel-messi-in-the-champions-league-records-stats-who-he-/">Messi has scored 129 goals in 163 appearances</a>, excluding qualifying matches. Similar to what we have seen when comparing Ronaldo and Messi's domestic league performances, Ronaldo has the upper hand in total number of goals but he has also played more games than Messi. The thing that I found very interesting when looking at <a href="https://www.uefa.com/uefachampionsleague/history/rankings/players/assists/">UEFA's assists data</a> is that Ronaldo actually has more recorded assists than Messi in this competition; this is interesting because Messi is the player more known to create for his teammates while Ronaldo is one who scores. This gives Ronaldo a total goal contribution of a staggering 182 compared to Messi's 169. This is different from what we saw when we compared the two performances in their domestic leagues, we saw that Messi had the advantage in those overall goal contributions while still playing less games. Using these figures, Messi averaged 1.04 goal contributions per appearance, while Ronaldo averaged 0.99. This again follows the similar trend that even though Ronaldo has the advantage of having more total goal contributions, Messi averaged more goal contributions per appearance.
 </p>
 
-<iframe src="https://datawrapper.dwcdn.net/GSi6y/1/" height="600" title="Champions League Performances"></iframe>
+<div class="chart">
+    <iframe src="https://datawrapper.dwcdn.net/GSi6y/1/" height="600" title="Champions League Performances"></iframe>
+</div>
 
 <p>
 Another way to compare the two's success in the Champions League is to look at their achievements in it. According to <a href="https://www.uefa.com/uefachampionsleague/news/02a7-2136b8f054ea-76a61b3f9d24-1000--cristiano-ronaldo-in-the-champions-league-records-stats-wh/">UEFA's breakdown of Ronaldo's career</a>, Ronaldo won the Champions League an amazing 5 times, once with Manchester United and four times with Real Madrid. Messi in total won the competition four times, all were with Barcelona. Ronaldo also holds the record as he scored the most goals in a single Champions League season, scoring 17 goals in the 2013-2014 season. As I think about the game as a player, I think that both Messi and Ronaldo's ability to stay consistent and perform at such a high level for a long time is a feat that needs constant praise and recognition.
@@ -219,7 +339,9 @@ Though Messi averaged more goal contributions per appearance, I think that I wou
 Another competition that I wanted to look at was the World Cup. Unlike domestic soccer, the World Cup is the greatest competition in the sport. Unlike club soccer, where players have the ability to switch teams throughout their careers, international soccer involves representing a national team under FIFA's eligibility rules. As someone who plays soccer, I think that playing and representing your country is one of the biggest honors you can get while playing soccer. This makes the World Cup a key competition to look at when comparing which player between Messi and Ronaldo had the better career. In my collected World Cup dataset, Ronaldo has scored 11 goals in 27 total appearances, while Messi has scored 21 goals in 34 appearances. The data shows something different than what we saw in the domestic league and Champions League total goals, as Messi is the one leading in total goals. We do have to consider that Messi has played seven more games than Ronaldo during the competition. Messi averaged 0.62 goals per game, while Ronaldo averaged 0.41. This shows us that not only did Messi score more goals overall but he also has a higher rate per appearance. FIFA publishes <a href="https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers">World Cup goalscoring records</a> and <a href="https://www.fifa.com/en/tournaments/mens/worldcup/articles/players-most-appearances-games-matches-history">appearance records</a> for comparison.
 </p>
 
-<iframe src="https://datawrapper.dwcdn.net/jDtrD/1/" height="600" title="World Cup Goals by Tournament"></iframe>
+<div class="chart">
+    <iframe src="https://datawrapper.dwcdn.net/jDtrD/1/" height="600" title="World Cup Goals by Tournament"></iframe>
+</div>
 
 <p>
 When looking at the graph above, what really stuck out for me was how Messi's goalscoring totals increased later in his career. In my collected dataset, Messi scored a total of six goals in his first four World Cups, but then did the unthinkable and scored a staggering 15 goals in his last two. Ronaldo, in his best World Cup run scored a total of four goals which was in the 2018 edition. Something that we have to give Ronaldo credit for is him scoring in all six of the World Cups that he has played, that's something that Messi wasn't able to accomplish.
@@ -279,90 +401,88 @@ Ultimately, based on the achievements and data that we looked at throughout this
 
 <ol>
 
-<li>
-<a href="https://fbref.com/en/players/d70ce98e/Lionel-Messi">
-FBref - Lionel Messi Player Statistics
-</a>
-</li>
+    <li>
+        <a href="https://fbref.com/en/players/d70ce98e/Lionel-Messi">
+            FBref - Lionel Messi Player Statistics
+        </a>
+    </li>
 
-<li>
-<a href="https://fbref.com/en/players/dea698d9/Cristiano-Ronaldo">
-FBref - Cristiano Ronaldo Player Statistics
-</a>
-</li>
+    <li>
+        <a href="https://fbref.com/en/players/dea698d9/Cristiano-Ronaldo">
+            FBref - Cristiano Ronaldo Player Statistics
+        </a>
+    </li>
 
-<li>
-<a href="https://www.uefa.com/uefachampionsleague/news/02a7-212c29181390-c681db1beaba-1000--lionel-messi-in-the-champions-league-records-stats-who-he-/">
-UEFA - Lionel Messi Champions League Records
-</a>
-</li>
+    <li>
+        <a href="https://www.uefa.com/uefachampionsleague/news/02a7-212c29181390-c681db1beaba-1000--lionel-messi-in-the-champions-league-records-stats-who-he-/">
+            UEFA - Lionel Messi Champions League Records
+        </a>
+    </li>
 
-<li>
-<a href="https://www.uefa.com/uefachampionsleague/news/02a7-2136b8f054ea-76a61b3f9d24-1000--cristiano-ronaldo-in-the-champions-league-records-stats-wh/">
-UEFA - Cristiano Ronaldo Champions League Records
-</a>
-</li>
+    <li>
+        <a href="https://www.uefa.com/uefachampionsleague/news/02a7-2136b8f054ea-76a61b3f9d24-1000--cristiano-ronaldo-in-the-champions-league-records-stats-wh/">
+            UEFA - Cristiano Ronaldo Champions League Records
+        </a>
+    </li>
 
-<li>
-<a href="https://www.uefa.com/uefachampionsleague/history/rankings/players/assists/">
-UEFA - Champions League All-Time Assists
-</a>
-</li>
+    <li>
+        <a href="https://www.uefa.com/uefachampionsleague/history/rankings/players/assists/">
+            UEFA - Champions League All-Time Assists
+        </a>
+    </li>
 
-<li>
-<a href="https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers">
-FIFA - World Cup All-Time Leading Scorers
-</a>
-</li>
+    <li>
+        <a href="https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers">
+            FIFA - World Cup All-Time Leading Scorers
+        </a>
+    </li>
 
-<li>
-<a href="https://www.fifa.com/en/tournaments/mens/worldcup/articles/players-most-appearances-games-matches-history">
-FIFA - World Cup Appearance Records
-</a>
-</li>
+    <li>
+        <a href="https://www.fifa.com/en/tournaments/mens/worldcup/articles/players-most-appearances-games-matches-history">
+            FIFA - World Cup Appearance Records
+        </a>
+    </li>
 
-<li>
-<a href="https://www.fifa.com/en/tournaments/mens/worldcup/articles/players-most-wins-victories">
-FIFA - World Cup Victory Records
-</a>
-</li>
+    <li>
+        <a href="https://www.fifa.com/en/tournaments/mens/worldcup/articles/players-most-wins-victories">
+            FIFA - World Cup Victory Records
+        </a>
+    </li>
 
-<li>
-<a href="https://www.uefa.com/uefachampionsleague/news/0242-0e97e0ac1cb3-eef786ff788c-1000--ballon-d-or-winner-messi-s-records/">
-UEFA - Lionel Messi Career Records
-</a>
-</li>
+    <li>
+        <a href="https://www.uefa.com/uefachampionsleague/news/0242-0e97e0ac1cb3-eef786ff788c-1000--ballon-d-or-winner-messi-s-records/">
+            UEFA - Lionel Messi Career Records
+        </a>
+    </li>
 
-<li>
-<a href="https://www.uefa.com/uefanationsleague/history/2025/">
-UEFA - Nations League 2024/25 Season
-</a>
-</li>
+    <li>
+        <a href="https://www.uefa.com/uefanationsleague/history/2025/">
+            UEFA - Nations League 2024/25 Season
+        </a>
+    </li>
 
-<li>
-<a href="https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-has-won-football-s-most-prestig/">
-UEFA - Ballon d'Or Winners
-</a>
-</li>
+    <li>
+        <a href="https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-has-won-football-s-most-prestig/">
+            UEFA - Ballon d'Or Winners
+        </a>
+    </li>
 
-<li>
-<a href="https://www.uefa.com/uefachampionsleague/news/0240-0e9820faf5bc-aef12ea39713-1000--how-do-gerd-muller-lionel-messi-and-cristiano/">
-UEFA - European Goalscoring Comparison
-</a>
-</li>
+    <li>
+        <a href="https://www.uefa.com/uefachampionsleague/news/0240-0e9820faf5bc-aef12ea39713-1000--how-do-gerd-muller-lionel-messi-and-cristiano/">
+            UEFA - European Goalscoring Comparison
+        </a>
+    </li>
 
-<li>
-<a href="https://www.uefa.com/uefaeuro/history/seasons/2016/">
-UEFA - European Championship 2016
-</a>
-</li>
+    <li>
+        <a href="https://www.uefa.com/uefaeuro/history/seasons/2016/">
+            UEFA - European Championship 2016
+        </a>
+    </li>
 
 </ol>
 
-<h2>Data Notes</h2>
-
 <p>
-Domestic league statistics are based on the FBref dataset collected for this project. Champions League goals and appearances exclude qualifying matches. The qualifying scope of the assists data may differ.
+Domestic league figures are based on the FBref dataset collected for this project. Champions League goals and appearances exclude qualifying matches. The qualifying scope of the assists data may differ.
 </p>
 
 </article>
